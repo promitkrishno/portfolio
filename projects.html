@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Promit Krishno Sarker</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">Promit<span>.dev</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About & Skills</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container page-content">
+    <h1>Featured Projects</h1>
+    <p class="subtitle">Filter my work by category using the interactive buttons below.</p>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+      <button class="filter-btn" data-filter="backend">Backend</button>
+      <button class="filter-btn" data-filter="uiux">UI/UX</button>
+    </div>
+
+    <section class="projects-grid">
+      <!-- Project 1 -->
+      <article class="project-card" data-category="fullstack">
+        <img src="images/konka-venus.png" alt="Konka Venus e-commerce web application screenshot">
+        <div class="project-body">
+          <h2>Konka Venus Web</h2>
+          <p>Full-stack e-commerce web application featuring an admin gallery manager, JWT authentication, and responsive UI.</p>
+          <p class="tech-tags">Next.js • Prisma • PostgreSQL • Cloudinary • Vercel</p>
+          <a href="https://konka-venus.vercel.app/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Live Demo</a>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card" data-category="backend">
+        <img src="images/threadtrace.png" alt="ThreadTrace lineage-tracking architecture screenshot">
+        <div class="project-body">
+          <h2>ThreadTrace</h2>
+          <p>Lineage-tracking backend system using CQRS JSONB passports, hash-chained events, and k6 load testing.</p>
+          <p class="tech-tags">Java • Spring Batch • PostgreSQL • k6 • GitHub CI</p>
+          <a href="https://github.com/promitkrishno/threadtrace" target="_blank" rel="noopener" class="btn btn-primary btn-sm">View on GitHub</a>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card" data-category="fullstack">
+        <img src="images/landtech.png" alt="LandTech DeedVerify QR verification prototype screenshot">
+        <div class="project-body">
+          <h2>LandTech DeedVerify</h2>
+          <p>Land-deed registration and verification prototype with QR code generation, cryptographic hash checks, and tamper detection (Hackathon Top 110).</p>
+          <p class="tech-tags">Node.js • SQLite • QR Code • Crypto Hash</p>
+          <a href="https://github.com/promitkrishno/landtech-deedverify" target="_blank" rel="noopener" class="btn btn-primary btn-sm">View on GitHub</a>
+        </div>
+      </article>
+
+      <!-- Project 4 -->
+      <article class="project-card" data-category="uiux">
+        <img src="images/meeting-mediator.png" alt="Autonomous Meeting Conflict Mediator Figma prototype screenshot">
+        <div class="project-body">
+          <h2>Autonomous Meeting Conflict Mediator</h2>
+          <p>Interactive Figma UI/UX prototype for an AI-assisted calendar utility that balances team workloads and resolves scheduling conflicts.</p>
+          <p class="tech-tags">Figma • UI/UX Design • Prototyping</p>
+          <a href="https://pear-net-28732732.figma.site/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open Prototype</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Promit Krishno Sarker | <a href="https://github.com/promitkrishno" target="_blank" rel="noopener">More on GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

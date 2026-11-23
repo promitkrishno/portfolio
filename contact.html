@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Promit Krishno Sarker</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">Promit<span>.dev</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About & Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container page-content">
+    <h1>Contact Me</h1>
+    <p class="subtitle">Have an internship opportunity, project idea, or question? Send a message below.</p>
+
+    <div class="contact-layout">
+      <aside class="contact-info card">
+        <h2>Direct Details</h2>
+        <ul class="bullet-list">
+          <li><strong>Email:</strong> <a href="mailto:promitkrishno@gmail.com">promitkrishno@gmail.com</a></li>
+          <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/promit-krishno-572497262" target="_blank" rel="noopener">linkedin.com/in/promit-krishno</a></li>
+          <li><strong>GitHub:</strong> <a href="https://github.com/promitkrishno" target="_blank" rel="noopener">github.com/promitkrishno</a></li>
+          <li><strong>Address:</strong> Changaon, Ashulia, Dhaka, Bangladesh</li>
+        </ul>
+      </aside>
+
+      <form id="contactForm" class="contact-form card" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+
+        <fieldset class="form-group">
+          <legend>Purpose of Contact *</legend>
+          <label class="inline-option">
+            <input type="radio" name="purpose" value="Internship" checked> Internship Opportunity
+          </label>
+          <label class="inline-option">
+            <input type="radio" name="purpose" value="Project"> Project Collaboration
+          </label>
+          <label class="inline-option">
+            <input type="radio" name="purpose" value="General"> General Inquiry
+          </label>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="roleArea">Area of Interest</label>
+          <select id="roleArea" name="roleArea">
+            <option value="Full-Stack Web Development">Full-Stack Web Development</option>
+            <option value="Backend Engineering">Backend Engineering (Node.js / Java)</option>
+            <option value="Mobile Development">Mobile App Development (Flutter)</option>
+            <option value="UI/UX Design">UI/UX Prototyping (Figma)</option>
+          </select>
+        </div>
+
+        <fieldset class="form-group">
+          <legend>Preferred Follow-up Method</legend>
+          <label class="inline-option">
+            <input type="checkbox" name="contactMethod" value="Email" checked> Email
+          </label>
+          <label class="inline-option">
+            <input type="checkbox" name="contactMethod" value="LinkedIn"> LinkedIn Message
+          </label>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <div id="formFeedback" class="form-feedback" aria-live="polite"></div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Promit Krishno Sarker | Changaon, Ashulia, Dhaka, Bangladesh</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

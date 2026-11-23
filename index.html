@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Promit Krishno Sarker | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">Promit<span>.dev</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About & Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="badge">Open for Software Engineering Internships</p>
+        <h1>Hi, I'm <span>Promit Krishno Sarker</span></h1>
+        <p class="lead">
+          Final-year CSE student and full-stack developer excited about learning and adapting to new technologies.
+          Currently seeking a software engineering internship to gain hands-on industry experience and grow my technical skills.
+        </p>
+        <div class="hero-actions">
+          <a href="projects.html" class="btn btn-primary">View My Projects</a>
+          <a href="contact.html" class="btn btn-outline">Contact Me</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/promitkrishno" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/promit-krishno-572497262" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:promitkrishno@gmail.com">Email</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="images/profile.jpg" alt="Portrait of Promit Krishno Sarker">
+      </div>
+    </section>
+
+    <section class="highlights container">
+      <h2>What I Bring to a Team</h2>
+      <ul class="highlight-list">
+        <li>
+          <h3>Full-Stack Web & Mobile</h3>
+          <p>Building responsive web apps and mobile products with Next.js, Node.js, HTML/CSS/JS, and Flutter.</p>
+        </li>
+        <li>
+          <h3>Backend & Data Systems</h3>
+          <p>Designing structured APIs and batch pipelines using Java, Spring Batch, Prisma, PostgreSQL, and SQLite.</p>
+        </li>
+        <li>
+          <h3>Fast Adaptation</h3>
+          <p>Quickly picking up new frameworks, cloud tools (AWS, Firebase, Vercel), and collaborative Git workflows.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Live GitHub Stats loaded via jQuery AJAX -->
+    <section class="github-section container">
+      <h2>Live GitHub Overview (AJAX)</h2>
+      <div id="githubStats" class="stats-grid">
+        <p>Loading live GitHub profile data...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Promit Krishno Sarker | Changaon, Ashulia, Dhaka, Bangladesh</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
